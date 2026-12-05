@@ -4,6 +4,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        Game will not open or update? Try the [troubleshooting steps](https://github.com/marion-morris/pub#troubleshooting) first.
+
         Reports here are public. Please leave out private details, such as file paths, file names, names, and emails. Describe a screenshot in words, or hide the private parts first.
   - type: input
     id: product
