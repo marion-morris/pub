@@ -1,0 +1,33 @@
+name: Report a problem
+description: Something is broken, confusing, or not working in a game or app.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports here are public. Please leave out private details, such as file paths, names, and emails.
+  - type: input
+    id: product
+    attributes:
+      label: Game or app
+      placeholder: Hearts
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown on the About page.
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Screen
+      description: From the Copy details button in Help, if you used it.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
